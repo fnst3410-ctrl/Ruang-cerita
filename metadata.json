@@ -1,0 +1,6 @@
+{
+  "name": "Pertanyaan di Ujung Sore",
+  "description": "Cerita pendek interaktif tentang seseorang yang pernah menanyakan hari pernikahan saat berpacaran, sebelum akhirnya menuliskan nama orang lain di undangannya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
